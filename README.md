@@ -41,6 +41,8 @@ workplace support while maintaining operational safety.
 
 ## Architecture
 
+![DeskMate AI Architecture](architecture.png)
+
 ```mermaid
 flowchart TD
     A[Employee - Voice or Text] <-->|WebSocket| B[DeskMate AI - Cloud Run]
