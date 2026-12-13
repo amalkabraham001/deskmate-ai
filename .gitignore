@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.backup
+*.zip
+credentials.json
+secrets.json
+service-account.json
+.venv/
+venv/
+.DS_Store
