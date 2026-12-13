@@ -118,6 +118,20 @@ that allows users to experience Gemini Live interaction
 and the human approval workflow without accessing
 private enterprise infrastructure.
 
+## Try DeskMate AI
+
+Experience DeskMate AI directly from your browser.
+
+**Live Demo:** [Launch DeskMate AI](https://deskmate-ai-517115204772.asia-south1.run.app)
+
+**Demo Password:** `DeskMate2026`
+
+The public demo uses Google Gemini Live API for real-time voice interaction and a simulated Azure Virtual Desktop environment to demonstrate the human approval and infrastructure automation workflow.
+
+No real enterprise infrastructure is accessed or modified through this public demonstration.
+
+For the best experience, use Google Chrome or Microsoft Edge and allow microphone access.
+
 ### Private Live Integration
 
 The live-avd directory contains the real Azure
