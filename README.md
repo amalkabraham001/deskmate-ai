@@ -278,9 +278,10 @@ controlled, transparent and accountable.
 
 ## Author
 
-Amal Abraham
+Amal K Abraham
+We are part of "Digital Workplace Heroes" team in Hack2Skill
 
 Designed and developed with AI-assisted development
-as part of a Google Gemini innovation competition
+as part of a Google Gemini Enterprise innovation competition
 prototype.
 
