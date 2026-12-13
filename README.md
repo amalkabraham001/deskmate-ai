@@ -39,7 +39,7 @@ workplace support while maintaining operational safety.
 - Cancellation without infrastructure changes
 - Backend execution and verification reporting
 
-## Architecture
+## Architecture and workflow
 
 ![DeskMate AI Architecture](architecture.png)
 
